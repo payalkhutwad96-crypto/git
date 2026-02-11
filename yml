@@ -1,0 +1,8 @@
+name: first CI job
+on:[Push]
+jobs:
+    simple_job:
+    runs_on:ubuntu_latest
+    steps:
+          -name print message
+          run:echo "C1 is running successfully"
